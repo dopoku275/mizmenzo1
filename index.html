@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>mizmensevent — Event Planning & Production</title>
+  <meta name="description" content="mizmensevent — Professional event planning, coordination and production. Weddings, corporate events, birthdays, launch parties." />
+  <meta property="og:title" content="mizmensevent" />
+  <meta property="og:description" content="Event planning & production. Weddings, corporate events, birthdays, launch parties." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.example" />
+  <meta property="og:image" content="https://yourdomain.example/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#d62828;
+      --accent-2:#f77f00;
+      --muted:#667085;
+      --bg:#fbfbfb;
+      --card:#ffffff;
+      --radius:12px;
+      --max-width:1100px;
+      --container-pad:20px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #111827;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    header{
+      background:linear-gradient(90deg,rgba(214,40,40,0.06),rgba(247,127,0,0.03));
+      border-bottom:1px solid rgba(0,0,0,0.04);
+      position:sticky;top:0;z-index:40;
+      backdrop-filter: blur(4px);
+    }
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:var(--container-pad)}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    }
+    .brand h1{margin:0;font-size:18px}
+    .contact-sm{font-size:14px;color:var(--muted)}
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{padding:8px 12px;border-radius:8px;font-weight:600}
+    .btn-primary{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;font-weight:700;box-shadow:0 6px 18px rgba(214,40,40,0.12)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    .hero-left h2{font-size:34px;margin:0 0 12px}
+    .hero-left p{color:var(--muted);margin:0 0 18px}
+    .hero-cta{display:flex;gap:12px;align-items:center}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 8px 30px rgba(15,23,42,0.04)}
+    .features{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .feature{flex:1 1 160px;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(0,0,0,0.01),transparent);font-weight:600}
+    .hero-right{display:flex;flex-direction:column;gap:12px}
+
+    /* Portfolio */
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .insta-card{background:#fff;border-radius:12px;overflow:hidden;min-height:200px;display:flex;align-items:center;justify-content:center}
+    .insta-placeholder{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:14px;padding:20px;text-align:center}
+
+    /* Services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.03)}
+    .service h4{margin:0 0 8px}
+
+    footer{padding:28px 0;margin-top:40px;border-top:1px solid rgba(0,0,0,0.04)}
+    .footer-grid{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap}
+    .contact-card{min-width:260px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr; padding-bottom:10px}
+      .portfolio{grid-template-columns:repeat(2,1fr)}
+      .services{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      .portfolio{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+      .topbar{flex-direction:column;align-items:flex-start;gap:12px}
+      .hero-right{order:2}
+    }
+
+    /* minimal form styles */
+    input, textarea, button{font-family:inherit}
+    .form-row{display:flex;gap:8px}
+    .form-row > *{flex:1}
+    .field{padding:10px;border-radius:10px;border:1px solid rgba(5,5,5,0.06)}
+    .small-muted{color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <div class="brand">
+      <div class="logo">MZ</div>
+      <div>
+        <h1>mizmensevent</h1>
+        <div class="contact-sm">Event planning & production — professional management</div>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:20px">
+      <div class="contact-sm">📧 <a href="mailto:mizmensevent@gmail.com">mizmensevent@gmail.com</a> &nbsp; 📞 <a href="tel:+13478403938">+1 (347) 840-3938</a></div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact" class="btn-primary">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" role="main">
+  <section class="hero">
+    <div class="hero-left">
+      <h2>We design events people remember.</h2>
+      <p>mizmensevent — full service event planning, coordination and production for weddings, corporate functions, birthdays and launches. Clear budgets, seamless on-site execution and creative design.</p>
+
+      <div class="card">
+        <div class="hero-cta">
+          <a class="btn-primary" href="#contact">Book a consultation</a>
+          <a href="mailto:mizmensevent@gmail.com" style="padding:10px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.06;background:white">Email us</a>
+        </div>
+        <div class="features" aria-hidden="false" style="margin-top:14px">
+          <div class="feature">Venue sourcing</div>
+          <div class="feature">Full design & styling</div>
+          <div class="feature">Logistics & production</div>
+          <div class="feature">AV & lighting</div>
+          <div class="feature">Vendor management</div>
+          <div class="feature">On-site coordination</div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="hero-right">
+      <div class="card">
+        <strong>Quick contact</strong>
+        <div style="margin-top:10px" class="small-muted">Schedule a free call — we’ll discuss concept, capacity, and budget.</div>
+        <div style="margin-top:12px">
+          <a class="btn-primary" href="tel:+13478403938">Call +1 (347) 840-3938</a>
+        </div>
+        <div style="margin-top:10px" class="small-muted">Follow our visuals on Instagram: <a href="https://instagram.com/mizmensevent" target="_blank">@mizmensevent</a></div>
+      </div>
+
+      <div class="card">
+        <strong>Services snapshot</strong>
+        <ul style="margin:10px 0 0 18px;color:var(--muted);padding:0">
+          <li>Weddings & private parties</li>
+          <li>Corporate events & product launches</li>
+          <li>Themed events & cultural programmes</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="margin-top:18px">
+    <h3 style="margin:0 0 10px">What we do</h3>
+    <div class="services">
+      <div class="service">
+        <h4>Full event management</h4>
+        <p class="small-muted">From brief to on-site execution — planning, vendor procurement and timeline management.</p>
+      </div>
+      <div class="service">
+        <h4>Design & styling</h4>
+        <p class="small-muted">Creative direction, theming, floral and furniture curation to make your event unique.</p>
+      </div>
+      <div class="service">
+        <h4>Production & logistics</h4>
+        <p class="small-muted">Technical production, AV, load-in/out schedules and safe crowd flows for smooth events.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Instagram gallery -->
+  <section id="portfolio" style="margin-top:28px">
+    <h3 style="margin-bottom:12px">Selected events & gallery</h3>
+
+    <!--
+      Important: Instagram embeds
+      --------------------------
+      Instagram requires embedding individual posts. To show a live Instagram post:
+      1. Go to the Instagram post in a browser (https://www.instagram.com/p/POST_ID/)
+      2. Click the three dots (...) on the post and choose "Embed", then copy the embed code.
+      3. Replace the placeholder <blockquote> entries below with the embed code(s) Instagram provides.
+      4. The page includes Instagram's embed.js below which will render the posts.
+
+      If you don't want to embed posts manually, you can:
+      - Upload high-quality photos to your site and replace the <img> sources in the .insta-card elements
+      - Use a third-party widget (SnapWidget, LightWidget, etc.) — those give a single embed snippet.
+
+      Below are three placeholders you can replace quickly.
+    -->
+
+    <div class="portfolio" aria-live="polite">
+      <!-- Placeholder card 1 — replace with real Instagram embed or image -->
+      <div class="insta-card card" role="article" aria-label="Instagram image 1">
+        <!-- Example: replace this content with Instagram embed code or an <img src="..."> -->
+        <div class="insta-placeholder">
+          <svg width="48" height="48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="8" fill="#eee"/></svg>
+          <div><strong>Instagram post 1</strong></div>
+          <div class="small-muted">Replace with actual Instagram embed or uploaded image.</div>
+          <div style="margin-top:8px"><a href="https://instagram.com/mizmensevent" target="_blank">@mizmensevent</a></div>
+        </div>
+      </div>
+
+      <!-- Placeholder card 2 -->
+      <div class="insta-card card" role="article" aria-label="Instagram image 2">
+        <div class="insta-placeholder">
+          <svg width="48" height="48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="8" fill="#eee"/></svg>
+          <div><strong>Instagram post 2</strong></div>
+          <div class="small-muted">Replace with real embed or uploaded image.</div>
+        </div>
+      </div>
+
+      <!-- Placeholder card 3 -->
+      <div class="insta-card card" role="article" aria-label="Instagram image 3">
+        <div class="insta-placeholder">
+          <svg width="48" height="48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="8" fill="#eee"/></svg>
+          <div><strong>Instagram post 3</strong></div>
+          <div class="small-muted">Replace with real embed or uploaded image.</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top:12px;color:var(--muted)">Tip: For best visual quality upload images sized at least 1200px on the longest side.</p>
+  </section>
+
+  <!-- Contact / Book -->
+  <section id="contact" style="margin-top:28px">
+    <h3>Contact & booking</h3>
+    <div class="card" style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+      <div style="flex:1;min-width:300px">
+        <h4>Get in touch</h4>
+        <p class="small-muted">Email or call to schedule a free consultation.</p>
+        <p style="margin:6px 0"><strong>Email:</strong> <a href="mailto:mizmensevent@gmail.com">mizmensevent@gmail.com</a></p>
+        <p style="margin:6px 0"><strong>Phone:</strong> <a href="tel:+13478403938">+1 (347) 840-3938</a></p>
+        <p style="margin:6px 0"><strong>Instagram:</strong> <a href="https://instagram.com/mizmensevent" target="_blank">@mizmensevent</a></p>
+      </div>
+
+      <div style="flex:1;min-width:300px">
+        <h4>Request a quote</h4>
+        <!-- Simple contact form that sends an email via mailto (no backend) -->
+        <form id="contactForm" onsubmit="return handleSubmit(event)" style="display:flex;flex-direction:column;gap:8px">
+          <input class="field" id="name" name="name" placeholder="Your name" required />
+          <input class="field" id="email" name="email" type="email" placeholder="Your email" required />
+          <input class="field" id="phone" name="phone" placeholder="Phone (optional)" />
+          <textarea class="field" id="message" name="message" rows="4" placeholder="Tell us about your event (date, guests, location)..." required></textarea>
+          <div style="display:flex;gap:8px;align-items:center">
+            <button class="btn-primary" type="submit">Send request</button>
+            <div class="small-muted">We aim to reply within 24 hours.</div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Optional: About / Credentials -->
+  <section style="margin-top:28px">
+    <h3>About mizmensevent</h3>
+    <p class="small-muted">We specialise in hands-on coordination and creative direction for small-to-medium scale events. If you need a refined, stress-free experience with vendors you can trust, we handle everything from concept to clean-up.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h4>mizmensevent</h4>
+      <div class="small-muted">Professional event planning & production</div>
+      <div style="margin-top:12px" class="small-muted">© <span id="year"></span> mizmensevent</div>
+    </div>
+
+    <div class="contact-card">
+      <strong>Contact</strong>
+      <p style="margin:6px 0"><a href="mailto:mizmensevent@gmail.com">mizmensevent@gmail.com</a></p>
+      <p style="margin:6px 0"><a href="tel:+13478403938">+1 (347) 840-3938</a></p>
+      <p style="margin:6px 0"><a href="https://instagram.com/mizmensevent" target="_blank">@mizmensevent</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Instagram embed JS (only needed if you include actual Instagram blockquote embeds) -->
+<script async defer src="//www.instagram.com/embed.js"></script>
+
+<script>
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Simple mailto-based form handling
+  function handleSubmit(e){
+    e.preventDefault();
+    const name = encodeURIComponent(document.getElementById('name').value.trim());
+    const email = encodeURIComponent(document.getElementById('email').value.trim());
+    const phone = encodeURIComponent(document.getElementById('phone').value.trim());
+    const message = encodeURIComponent(document.getElementById('message').value.trim());
+
+    const subject = encodeURIComponent('Website booking request from ' + name);
+    const body = [
+      'Name: ' + decodeURIComponent(name),
+      'Email: ' + decodeURIComponent(email),
+      'Phone: ' + decodeURIComponent(phone),
+      '',
+      'Message:',
+      decodeURIComponent(message)
+    ].join('%0D%0A');
+
+    // Use mailto to open user's default email client.
+    window.location.href = 'mailto:mizmensevent@gmail.com?subject=' + subject + '&body=' + body;
+    return false;
+  }
+
+  /* QUICK INSTRUCTIONS for Instagram embeds:
+     - For each Instagram post you want on the page:
+       1) Open the post in a browser: https://www.instagram.com/p/POST_ID/
+       2) Click the three dots (...) and select "Embed" and copy the embed HTML.
+       3) Replace one of the <div class="insta-card"> ... </div> placeholders above with that embed HTML.
+       4) The embed.js script included near the end will convert those blockquotes into proper embedded posts.
+     - If Instagram refuses to embed due to privacy settings, upload the images directly to your host and replace the placeholder content with <img src="..."> tags.
+  */
+</script>
+</body>
+</html>
